@@ -4,7 +4,7 @@ I build software people pay for, and I ship it myself.
 
 I'm a computer science student at **Austin Peay State University** (3.9 GPA, graduating June 2027) who designs, builds, and launches iPhone and Apple Watch apps on my own. My apps have **10,000+ downloads** and **200+ paying subscribers**. Before software I managed a gym and ran inventory for a grocery store, and today I also lead math labs at APSU and work as a Meta Specialist at Best Buy.
 
-**Portfolio:** [garrettmichae1.github.io](https://garrettmichae1.github.io) &nbsp;|&nbsp; **Email:** [garrettiswoodside@gmail.com](mailto:garrettiswoodside@gmail.com) &nbsp;|&nbsp; **LinkedIn:** [garrettwoodside](https://www.linkedin.com/in/garrettwoodside/)
+**Portfolio:** [garrettmichae1.github.io](https://garrettmichae1.github.io) &nbsp;|&nbsp; **Email:** [garrettiswoodside@gmail.com](mailto:garrettiswoodside@gmail.com)
 
 ## Shipped apps
 
