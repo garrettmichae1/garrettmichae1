@@ -27,6 +27,6 @@ I'm a computer science student at **Austin Peay State University** (3.9 GPA, gra
 
 ## Tools I use
 
-Swift, SwiftUI, Python, Go, Rust, TypeScript, C, SQL, on device LLMs, MCP, and the App Store.
+Swift, Java, SwiftUI, Python, Go, Rust, TypeScript, C, SQL, on device LLMs, MCP, and the App Store.
 
 **Looking for:** product engineering, mobile, and AI engineering roles, including internships and new grad positions for 2027.
